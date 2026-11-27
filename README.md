@@ -50,9 +50,9 @@ Pero ahora he decidido hacer algo mucho mejor: Especializarme en **IA y Big Data
       <img class="jupyter-icon" src="https://github.com/user-attachments/assets/37804e8f-2d88-455a-ae1c-e7601df66a22" alt="Jupyter Notebook" style="width:48px;height:56px;object-fit: contain;"/>&nbsp;
       <img src="https://skillicons.dev/icons?i=anaconda" />&nbsp;
       <img src="https://skillicons.dev/icons?i=vscode" />&nbsp;
-      <img src="https://skillicons.dev/icons?i=r" />&nbsp;
       <img src="https://skillicons.dev/icons?i=mysql,mongodb" />&nbsp;
       <img src="https://raw.githubusercontent.com/xandemon/developer-icons/main/icons/json.svg" style="width:48px;height:48px;"/>&nbsp;
+      <img src="https://skillicons.dev/icons?i=r" />&nbsp;
       <img src="https://skillicons.dev/icons?i=aws,docker" />&nbsp;
       <img width="48" height="48" alt="mcp-icon" src="https://github.com/user-attachments/assets/28e519e2-d163-446f-aa35-5417207995fa" />&nbsp;
       <img width="48" height="56" alt="ollama-nav" src="https://github.com/user-attachments/assets/a04918df-7b3e-4c07-a9ac-2422ed55b992" />&nbsp;
