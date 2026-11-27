@@ -42,6 +42,7 @@ Pero ahora he decidido hacer algo mucho mejor: Especializarme en **IA y Big Data
     </div><br/>
     <p><strong>AI & Big Data</strong></p>
     <div style="display: flex; align-items: center; gap: 10px;">
+      <img src="https://skillicons.dev/icons?i=py" />&nbsp;
       <img src="https://github.com/xandemon/developer-icons/blob/main/icons/numpy.svg" style="width:44px;height:44px;" />&nbsp;
       <img class="pandas-icon" src="https://github.com/user-attachments/assets/fe563d3d-a6a9-437f-9e29-7df2d518a818" style="width:48px;height:48px;" alt="Pandas">&nbsp;
       <img src="https://skillicons.dev/icons?i=anaconda" />&nbsp;
