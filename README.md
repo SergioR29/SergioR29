@@ -52,7 +52,7 @@ Pero ahora he decidido hacer algo mucho mejor: Especializarme en **IA y Big Data
       <img width="96" height="48" alt="Scikit_learn_logo" src="https://github.com/user-attachments/assets/eda82b24-39b0-4580-a855-6d559ad547f4" />&nbsp;
       <img src="https://skillicons.dev/icons?i=aws,docker" />&nbsp;
       <img width="48" height="48" alt="mcp-icon" src="https://github.com/user-attachments/assets/28e519e2-d163-446f-aa35-5417207995fa" />&nbsp;
-      <img width="48" height="48" alt="ollama-nav" src="https://github.com/user-attachments/assets/a04918df-7b3e-4c07-a9ac-2422ed55b992" />&nbsp;
+      <img width="48" height="56" alt="ollama-nav" src="https://github.com/user-attachments/assets/a04918df-7b3e-4c07-a9ac-2422ed55b992" />&nbsp;
     </div><br/>
     <p><strong>Tools</strong></p>
     <div style="display: flex; align-items: center; gap: 10px;">
