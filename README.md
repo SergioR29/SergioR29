@@ -48,6 +48,7 @@ Pero ahora he decidido hacer algo mucho mejor: Especializarme en **IA y Big Data
       <img src="https://skillicons.dev/icons?i=anaconda" />&nbsp;
       <img class="jupyter-icon" src="https://github.com/user-attachments/assets/37804e8f-2d88-455a-ae1c-e7601df66a22" alt="Jupyter Notebook" style="width:52px;height:52px;object-fit: contain;"/>&nbsp;
       <img src="https://skillicons.dev/icons?i=r" />&nbsp;
+      <img src="https://skillicons.dev/icons?i=mysql,mongodb" />&nbsp;
       <img src="https://raw.githubusercontent.com/xandemon/developer-icons/main/icons/json.svg" style="width:48px;height:48px;"/>&nbsp;
       <img width="48" height="48" alt="Matplotlib_icon" src="https://github.com/user-attachments/assets/be7d0dd5-ebc4-433f-91f1-09d0fba90092" />&nbsp;
       <img width="96" height="48" alt="Scikit_learn_logo" src="https://github.com/user-attachments/assets/eda82b24-39b0-4580-a855-6d559ad547f4" />&nbsp;
