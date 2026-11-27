@@ -50,7 +50,9 @@ Pero ahora he decidido hacer algo mucho mejor: Especializarme en **IA y Big Data
       <img src="https://raw.githubusercontent.com/xandemon/developer-icons/main/icons/json.svg" style="width:48px;height:48px;"/>&nbsp;
       <img width="48" height="48" alt="Matplotlib_icon" src="https://github.com/user-attachments/assets/be7d0dd5-ebc4-433f-91f1-09d0fba90092" />&nbsp;
       <img width="96" height="48" alt="Scikit_learn_logo" src="https://github.com/user-attachments/assets/eda82b24-39b0-4580-a855-6d559ad547f4" />&nbsp;
-      <img src="https://skillicons.dev/icons?i=aws" />&nbsp;
+      <img src="https://skillicons.dev/icons?i=aws,docker" />&nbsp;
+      <img width="48" height="48" alt="mcp-icon" src="https://github.com/user-attachments/assets/28e519e2-d163-446f-aa35-5417207995fa" />&nbsp;
+      <img width="48" height="48" alt="ollama-nav" src="https://github.com/user-attachments/assets/a04918df-7b3e-4c07-a9ac-2422ed55b992" />&nbsp;
     </div><br/>
     <p><strong>Tools</strong></p>
     <div style="display: flex; align-items: center; gap: 10px;">
@@ -67,7 +69,7 @@ Pero ahora he decidido hacer algo mucho mejor: Especializarme en **IA y Big Data
       <img src="https://raw.githubusercontent.com/xandemon/developer-icons/4a10a1bdb1cc799956c089fc897332511d80ad52/icons/c-sharp.svg" style="width:48px;height:48px;" />&nbsp;
       <img src="https://skillicons.dev/icons?i=visualstudio,dotnet" />&nbsp;
       <img src="https://raw.githubusercontent.com/xandemon/developer-icons/4a10a1bdb1cc799956c089fc897332511d80ad52/icons/microsoft-sql-server-2.svg" style="width:48px;height:48px;"/>&nbsp;
-      <img src="https://skillicons.dev/icons?i=html,css,js,nodejs,docker" />&nbsp;
+      <img src="https://skillicons.dev/icons?i=html,css,js,nodejs" />&nbsp;
       <img width="48" height="48" alt="vercel-light" src="https://github.com/user-attachments/assets/2248e25d-4421-4aa9-ab44-e25567552b1c" />&nbsp;
       <img width="48" height="48" alt="antigravity_ide" src="https://github.com/user-attachments/assets/bc4a31fa-c1c2-4884-af0e-4c40c8d3e637" />&nbsp;
       <img width="48" height="48" alt="codex-color" src="https://github.com/user-attachments/assets/757d294d-a3b7-4e22-94ef-bc3dd7253542" />&nbsp;
