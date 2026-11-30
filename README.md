@@ -56,6 +56,8 @@ Pero ahora he decidido hacer algo mucho mejor: Especializarme en **IA y Big Data
       <img src="https://skillicons.dev/icons?i=aws,docker" />&nbsp;
       <img width="48" height="48" alt="mcp-icon" src="https://github.com/user-attachments/assets/28e519e2-d163-446f-aa35-5417207995fa" />&nbsp;
       <img width="48" height="56" alt="ollama-nav" src="https://github.com/user-attachments/assets/a04918df-7b3e-4c07-a9ac-2422ed55b992" />&nbsp;
+      <img src="https://github.com/user-attachments/assets/55bf6e09-162f-41f1-9b71-0614adf3c22b" alt="Hadoop" style="width:48px;height:48px;"/>&nbsp;
+      <img src="https://github.com/user-attachments/assets/6b561234-4830-4d9a-89e7-ee5dc3c8c4b0" alt="Apache Spark" style="width:96px;height:48px;"/>&nbsp;
     </div><br/>
     <p><strong>Tools</strong></p>
     <div style="display: flex; align-items: center; gap: 10px;">
